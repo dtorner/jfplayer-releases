@@ -1,0 +1,21 @@
+{
+  "versionCode": 1045002,
+  "versionName": "1.45.2",
+  "title": "Jeyfi 1.45.2",
+  "notes": "• Tarjeta del siguiente episodio: ←/→ pasan de «Ver ahora» a «Cancelar» (antes avanzaban o retrocedían el vídeo).",
+  "release": "jfplayer-release.apk",
+  "releaseSize": 67212716,
+  "releaseSha256": "ca720dba1b3b5b70963a60e3b4ae159fa6f943b3f8ccdce1cf87f9c27dcc2737",
+  "abis": {
+    "arm64-v8a": {
+      "file": "jfplayer-release-arm64-v8a.apk",
+      "size": 36445169,
+      "sha256": "4e878ea7f00faa420234a452c4f7b701abe91e83d914c437e2699f7f7aa46506"
+    },
+    "armeabi-v7a": {
+      "file": "jfplayer-release-armeabi-v7a.apk",
+      "size": 32849155,
+      "sha256": "a1562e94fc28ead9552f364fa3fd77716d2d243f7c2cd3a05eb4da0e636e65a0"
+    }
+  }
+}
