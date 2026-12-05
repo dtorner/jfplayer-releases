@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>dev.dtorner.jeyfi</groupId>
+  <artifactId>media3-decoder-ffmpeg-lgpl</artifactId>
+  <version>1.8.0-lgpl1</version>
+  <packaging>aar</packaging>
+  <licenses><license><name>LGPL</name></license></licenses>
+  <dependencies><dependency><groupId>androidx.media3</groupId><artifactId>media3-decoder</artifactId><version>1.8.0</version></dependency><dependency><groupId>androidx.media3</groupId><artifactId>media3-exoplayer</artifactId><version>1.8.0</version></dependency></dependencies>
+</project>

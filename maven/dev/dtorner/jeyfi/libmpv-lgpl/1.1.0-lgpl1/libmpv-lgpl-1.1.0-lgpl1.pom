@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>dev.dtorner.jeyfi</groupId>
+  <artifactId>libmpv-lgpl</artifactId>
+  <version>1.1.0-lgpl1</version>
+  <packaging>aar</packaging>
+  <licenses><license><name>LGPL</name></license></licenses>
+  <dependencies></dependencies>
+</project>
