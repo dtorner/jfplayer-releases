@@ -1,0 +1,59 @@
+diff --git a/buildscripts/build.sh b/buildscripts/build.sh
+index 2659eeb..f9335cf 100755
+--- a/buildscripts/build.sh
++++ b/buildscripts/build.sh
+@@ -6,7 +6,7 @@ cd "$( dirname "${BASH_SOURCE[0]}" )"
+ cleanbuild=0
+ nodeps=0
+ target=mpv-android
+-archs=(armv7l arm64 x86 x86_64)
++archs=(armv7l arm64)
+ 
+ getdeps () {
+ 	varname="dep_${1//-/_}[*]"
+diff --git a/buildscripts/scripts/ffmpeg.sh b/buildscripts/scripts/ffmpeg.sh
+index acf4a81..48aa6e9 100755
+--- a/buildscripts/scripts/ffmpeg.sh
++++ b/buildscripts/scripts/ffmpeg.sh
+@@ -28,7 +28,7 @@ cpuflags=
+ 	--arch=${ndk_triple%%-*} --cpu=$cpu --pkg-config=pkg-config --nm=llvm-nm \
+ 	--extra-cflags="-I$prefix_dir/include $cpuflags" --extra-ldflags="-L$prefix_dir/lib" \
+ 	--enable-{jni,mediacodec,mbedtls,libdav1d,libxml2} --disable-vulkan \
+-	--disable-static --enable-shared --enable-{gpl,version3} \
++	--disable-static --enable-shared --enable-version3 \
+ 	--disable-{stripping,doc,programs} \
+ 	--disable-{muxers,encoders,devices,filters} \
+ 	--disable-v4l2-m2m
+@@ -37,7 +37,6 @@ make -j$cores
+ make DESTDIR="$prefix_dir" install
+ 
+ ln -sf "$prefix_dir"/lib/libswresample.so "$native_dir"
+-ln -sf "$prefix_dir"/lib/libpostproc.so "$native_dir"
+ ln -sf "$prefix_dir"/lib/libavutil.so "$native_dir"
+ ln -sf "$prefix_dir"/lib/libavcodec.so "$native_dir"
+ ln -sf "$prefix_dir"/lib/libavformat.so "$native_dir"
+diff --git a/buildscripts/scripts/mpv.sh b/buildscripts/scripts/mpv.sh
+index 5663fd3..531d930 100755
+--- a/buildscripts/scripts/mpv.sh
++++ b/buildscripts/scripts/mpv.sh
+@@ -19,7 +19,7 @@ unset CC CXX # meson wants these unset
+ meson setup $build --cross-file "$prefix_dir"/crossfile.txt \
+ 	--default-library shared \
+ 	-Diconv=disabled -D{lua,libcurl}=enabled \
+-	-Dlibmpv=true -Dcplayer=false \
++	-Dlibmpv=true -Dcplayer=false -Dgpl=false \
+ 	-Dmanpage-build=disabled
+ 
+ ninja -C $build -j$cores
+diff --git a/libmpv/build.gradle.kts b/libmpv/build.gradle.kts
+index 33c5d7f..5d58568 100755
+--- a/libmpv/build.gradle.kts
++++ b/libmpv/build.gradle.kts
+@@ -15,6 +15,7 @@ android {
+ 
+     defaultConfig {
+         minSdk = 26
++        ndk { abiFilters += listOf("armeabi-v7a", "arm64-v8a") }
+         consumerProguardFiles("proguard-rules.pro")
+         externalNativeBuild {
+             cmake {

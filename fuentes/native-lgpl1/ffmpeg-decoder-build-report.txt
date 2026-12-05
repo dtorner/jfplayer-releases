@@ -1,0 +1,30 @@
+#define FFMPEG_LICENSE "LGPL version 2.1 or later"
+ffmpeg/android-libs:
+arm64-v8a
+armeabi-v7a
+x86
+x86_64
+
+ffmpeg/android-libs/arm64-v8a:
+libavcodec.a
+libavutil.a
+libswresample.a
+
+ffmpeg/android-libs/armeabi-v7a:
+libavcodec.a
+libavutil.a
+libswresample.a
+
+ffmpeg/android-libs/x86:
+libavcodec.a
+libavutil.a
+libswresample.a
+
+ffmpeg/android-libs/x86_64:
+libavcodec.a
+libavutil.a
+libswresample.a
+  1629032  1980-02-01 00:00   jni/arm64-v8a/libffmpegJNI.so
+  1520004  1980-02-01 00:00   jni/armeabi-v7a/libffmpegJNI.so
+  1646048  1980-02-01 00:00   jni/x86/libffmpegJNI.so
+  1737200  1980-02-01 00:00   jni/x86_64/libffmpegJNI.so
