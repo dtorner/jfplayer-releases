@@ -1,0 +1,21 @@
+{
+  "versionCode": 1048002,
+  "versionName": "1.48.2",
+  "title": "Jeyfi 1.48.2",
+  "notes": "• Home Assistant: el sensor «Estado» usa los estados estándar de los reproductores de HA (playing, paused, idle) en vez de texto en español, para automatizar igual que con cualquier media_player.",
+  "release": "jfplayer-release.apk",
+  "releaseSize": 67248188,
+  "releaseSha256": "6137eccb89feb471a534620ba369d7a5ec145d061edc14c922df4aabb730a223",
+  "abis": {
+    "arm64-v8a": {
+      "file": "jfplayer-release-arm64-v8a.apk",
+      "size": 36480641,
+      "sha256": "f649c8e821013342e5f972e0437e7975adecb56d9b7abf64a8ad69f2900c5ff5"
+    },
+    "armeabi-v7a": {
+      "file": "jfplayer-release-armeabi-v7a.apk",
+      "size": 32884627,
+      "sha256": "80a0d49222570fe12fe3fab92949b844d30b691dc77513b186df2d975f850ab3"
+    }
+  }
+}
