@@ -1,0 +1,21 @@
+{
+  "versionCode": 1069002,
+  "versionName": "1.69.2",
+  "title": "Jeyfi 1.69.2",
+  "notes": "• Corregido: la app se cerraba al abrir Descubrir (la 1.69.1 se compiló incompleta).",
+  "release": "jfplayer-release.apk",
+  "releaseSize": 67865782,
+  "releaseSha256": "1cae8a788155758621b2e7a10890b477c6f2ed526ef4e8d8b63a28d39394b3ba",
+  "abis": {
+    "arm64-v8a": {
+      "file": "jfplayer-release-arm64-v8a.apk",
+      "size": 36868859,
+      "sha256": "f496de614b1abb7b2af50977ad1ca050754ed82aaecd33ed253b26a92f53059e"
+    },
+    "armeabi-v7a": {
+      "file": "jfplayer-release-armeabi-v7a.apk",
+      "size": 33387533,
+      "sha256": "ae11333e02f1fe92c514d702e29279a39979f3c48c8b95c4bd25ccdf5472c408"
+    }
+  }
+}
