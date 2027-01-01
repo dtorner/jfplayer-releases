@@ -1,0 +1,53 @@
+{
+  "versionCode": 1080000,
+  "versionName": "1.80.0",
+  "title": "Jeyfi 1.80.0",
+  "notes": "• Inicio en la TV: el fondo se para mientras pasas de una tarjeta a otra y sigue, poco a poco, al quedarte quieto.\n• Teles con la gráfica justa: el fondo del inicio cambia de golpe, sin mezclar dos imágenes, y la tarjeta enfocada lleva solo el borde, sin halo.\n• Inicio y fichas: ya no se pinta debajo un velo de color que no se veía.",
+  "release": "jfplayer-release.apk",
+  "releaseSize": 65847243,
+  "releaseSha256": "3421423f8c232e9ba620f4c74134f8ad99c883c07be5beba9e519468c0479310",
+  "abis": {
+    "arm64-v8a": {
+      "file": "jfplayer-release-arm64-v8a.apk",
+      "size": 37083731,
+      "sha256": "dc4575e351a20a0535ef1fc20177d831929fb0ccb36c6495ada5474c903bdd3d",
+      "profiles": [
+        {
+          "file": "jfplayer-release-arm64-v8a-api28.dm",
+          "size": 4272,
+          "sha256": "8dad85f49d0e0f2a125552fc89b9ed8fc060580b41f9c7d5f684eca75de6bd21",
+          "minApi": 28,
+          "maxApi": 30
+        },
+        {
+          "file": "jfplayer-release-arm64-v8a-api31.dm",
+          "size": 4325,
+          "sha256": "615cdf8b427ff5549566162782d28462f1cef90c15f2be4c62755973ad8e5682",
+          "minApi": 31,
+          "maxApi": 10000
+        }
+      ]
+    },
+    "armeabi-v7a": {
+      "file": "jfplayer-release-armeabi-v7a.apk",
+      "size": 33586021,
+      "sha256": "671d133c8f920e30d1864b367c21c304c0b341320bfc121c643a1003f283af5f",
+      "profiles": [
+        {
+          "file": "jfplayer-release-armeabi-v7a-api28.dm",
+          "size": 4272,
+          "sha256": "8dad85f49d0e0f2a125552fc89b9ed8fc060580b41f9c7d5f684eca75de6bd21",
+          "minApi": 28,
+          "maxApi": 30
+        },
+        {
+          "file": "jfplayer-release-armeabi-v7a-api31.dm",
+          "size": 4325,
+          "sha256": "615cdf8b427ff5549566162782d28462f1cef90c15f2be4c62755973ad8e5682",
+          "minApi": 31,
+          "maxApi": 10000
+        }
+      ]
+    }
+  }
+}
